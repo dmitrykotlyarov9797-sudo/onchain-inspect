@@ -10,6 +10,10 @@
     "monitor": "tsx src/workers/monitoring.worker.ts",
     "db:init": "tsx src/database/init.ts",
     "db:test": "tsx src/database/test-repositories.ts",
+    "helius:test": "tsx src/blockchain/test-helius.ts",
+    "processor:test": "tsx src/blockchain/test-processor.ts",
+    "trade:test": "tsx src/analytics/test-trade-detector.ts",
+    "discovery:test": "tsx src/discovery/test-discovery.ts",
     "typecheck": "tsc --noEmit"
   },
   "repository": {
