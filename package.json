@@ -1,0 +1,39 @@
+{
+  "name": "onchain-inspect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx",
+    "discovery": "tsx src/workers/discovery.worker.ts",
+    "monitor": "tsx src/workers/monitoring.worker.ts",
+    "db:init": "tsx src/database/init.ts",
+    "db:test": "tsx src/database/test-repositories.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmitrykotlyarov9797-sudo/onchain-inspect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dmitrykotlyarov9797-sudo/onchain-inspect/issues"
+  },
+  "homepage": "https://github.com/dmitrykotlyarov9797-sudo/onchain-inspect#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
